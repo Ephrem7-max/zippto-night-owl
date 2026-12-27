@@ -1,0 +1,17 @@
+city_clean,launch_week,predicted_night_orders,lower_approx95,upper_approx95,method
+Bengaluru,9,1211.0,1126.7503930770793,1295.2496069229207,last-4-week moving average + empirical weekly scatter
+Bengaluru,10,1211.0,1126.7503930770793,1295.2496069229207,last-4-week moving average + empirical weekly scatter
+Bengaluru,11,1211.0,1126.7503930770793,1295.2496069229207,last-4-week moving average + empirical weekly scatter
+Bengaluru,12,1211.0,1126.7503930770793,1295.2496069229207,last-4-week moving average + empirical weekly scatter
+Gurugram,9,641.75,578.7651425605593,704.7348574394407,last-4-week moving average + empirical weekly scatter
+Gurugram,10,641.75,578.7651425605593,704.7348574394407,last-4-week moving average + empirical weekly scatter
+Gurugram,11,641.75,578.7651425605593,704.7348574394407,last-4-week moving average + empirical weekly scatter
+Gurugram,12,641.75,578.7651425605593,704.7348574394407,last-4-week moving average + empirical weekly scatter
+Hyderabad,9,612.75,550.9866710741721,674.5133289258279,last-4-week moving average + empirical weekly scatter
+Hyderabad,10,612.75,550.9866710741721,674.5133289258279,last-4-week moving average + empirical weekly scatter
+Hyderabad,11,612.75,550.9866710741721,674.5133289258279,last-4-week moving average + empirical weekly scatter
+Hyderabad,12,612.75,550.9866710741721,674.5133289258279,last-4-week moving average + empirical weekly scatter
+Mumbai,9,1104.5,1015.1783176751953,1193.8216823248047,last-4-week moving average + empirical weekly scatter
+Mumbai,10,1104.5,1015.1783176751953,1193.8216823248047,last-4-week moving average + empirical weekly scatter
+Mumbai,11,1104.5,1015.1783176751953,1193.8216823248047,last-4-week moving average + empirical weekly scatter
+Mumbai,12,1104.5,1015.1783176751953,1193.8216823248047,last-4-week moving average + empirical weekly scatter

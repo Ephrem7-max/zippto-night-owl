@@ -1,0 +1,9 @@
+# AI judgment statement (mandatory M7)
+
+**Where AI helped.** AI-assisted code drafting supported the pandas/SQLite cleaning pipeline, repeatable SQL for the 12 benchmark questions, the Streamlit layout, and the executive summary structure. Statistical outputs were run on the supplied real files, not imagined.
+
+**How it was independently checked.** Key checks are executable assertions: all economic columns agree across duplicate IDs; every refund `order_id` ending `-R` maps to a delivered parent; every night order belongs to a night-enabled store; every order's city matches the store master; 16 enabled stores x 56 nights x INR 2,300 = INR 2,060,800 exactly allocated; all 12 question SQL outputs reconcile to pandas aggregate exports; conversion and frequency use 42,000 assigned users including zeros; timezone conversion has explicit tests across midnight.
+
+**One concrete AI error and correction.** The first AI-drafted bootstrap helper treated percentage lift as meaningful for *all* outcomes, including negative night contribution margin per user. Because the control-group margin was below zero, its bootstrap percent-lift code tried to take percentiles of an empty array and failed. It was fixed to show an **absolute INR treatment-control difference** with confidence interval for negative-baseline margin (and no misleading percentage lift). The analysis was rerun and checked before reporting. This is a real, observed coding error from this analysis rather than a hypothetical caveat.
+
+**Judgment that remained human-checkable.** Refunds reduce goods margin at the specified 22% rate; all fixed store-nights count even if empty; fixed overhead cannot be interpreted as an independently randomized customer cost. The resulting business decision weighs contribution margin and persistence of effect, not order lift alone.

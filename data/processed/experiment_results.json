@@ -1,0 +1,229 @@
+{
+  "adjusted_frequency_poisson": {
+    "risk_ratio": 1.1489794189140752,
+    "ci95": [
+      1.1012814946410354,
+      1.1987432019080935
+    ],
+    "p_value": 1.366370687539999e-10,
+    "covariance": "HC1 robust",
+    "covariates": [
+      "city",
+      "pre_orders",
+      "account_age_at_launch_days"
+    ],
+    "pearson_dispersion": 3.424313965768686
+  },
+  "group_sizes": {
+    "free_delivery": 21098,
+    "control": 20902
+  },
+  "metrics": {
+    "conversion": {
+      "free": 0.21528106929566784,
+      "control": 0.2117500717634676,
+      "diff": 0.0035309975322002363,
+      "lift_pct": 1.6675307369645065,
+      "diff_ci95": [
+        -0.004709788283008327,
+        0.011136097281356656
+      ],
+      "lift_ci95_pct": [
+        -2.1767163003262597,
+        5.37990693906276
+      ],
+      "bootstrap_p_approx": 0.3751387347391787,
+      "cluster_normal_p": 0.3772729780691435,
+      "cluster_se_diff": 0.003999172388073638,
+      "reps": 900
+    },
+    "night_orders_per_assigned_user": {
+      "free": 0.74670584889563,
+      "control": 0.6501291742416994,
+      "diff": 0.0965766746539306,
+      "lift_pct": 14.854997818945147,
+      "diff_ci95": [
+        0.06606412603144304,
+        0.12314439927167935
+      ],
+      "lift_ci95_pct": [
+        9.974460910419499,
+        19.38506152694386
+      ],
+      "bootstrap_p_approx": 0.0022197558268590455,
+      "cluster_normal_p": 1.6435898650881002e-10,
+      "cluster_se_diff": 0.01511037753112376,
+      "reps": 900
+    },
+    "night_orders_per_night_buyer": {
+      "free": 3.468516072214883,
+      "control": 3.070266606416629,
+      "diff": 0.39824946579825404,
+      "lift_pct": 12.971168854390115,
+      "diff_ci95": [
+        0.3283790928182804,
+        0.47329981615458083
+      ],
+      "lift_ci95_pct": [
+        10.538488810945378,
+        15.53765632670739
+      ],
+      "bootstrap_p_approx": 0.0022197558268590455,
+      "cluster_normal_p": 1.3586995789243785e-29,
+      "cluster_se_diff": 0.03525286139162781,
+      "reps": 900
+    },
+    "night_aov": {
+      "free": 475.53594071346964,
+      "control": 474.54272205460296,
+      "diff": 0.9932186588666809,
+      "lift_pct": 0.20930015627811382,
+      "diff_ci95": [
+        -4.139498066816681,
+        6.302319356832068
+      ],
+      "lift_ci95_pct": [
+        -0.8686545564967985,
+        1.3342952433074309
+      ],
+      "bootstrap_p_approx": 0.6947835738068813,
+      "cluster_normal_p": 0.7081192214413168,
+      "cluster_se_diff": 2.652946478998825,
+      "reps": 900
+    },
+    "night_cm_per_assigned_user": {
+      "free": -26.689822124451947,
+      "control": -7.262041145264219,
+      "diff": -19.427780979187727,
+      "lift_pct": null,
+      "diff_ci95": [
+        -20.663756800052052,
+        -18.094718097457832
+      ],
+      "lift_ci95_pct": null,
+      "bootstrap_p_approx": 0.0022197558268590455,
+      "cluster_normal_p": 1.0120392553275994e-167,
+      "cluster_se_diff": 0.7038176133050202,
+      "reps": 900
+    },
+    "night_variable_cm_per_assigned_user": {
+      "free": 25.708060384870606,
+      "control": 38.44217255764999,
+      "diff": -12.734112172779383,
+      "lift_pct": -33.125370720613176,
+      "diff_ci95": [
+        -14.269815181012993,
+        -11.11496731290164
+      ],
+      "lift_ci95_pct": [
+        -36.25998197697174,
+        -29.786680157460157
+      ],
+      "bootstrap_p_approx": 0.0022197558268590455,
+      "cluster_normal_p": 5.047991423653596e-54,
+      "cluster_se_diff": 0.8228361758098844,
+      "reps": 900
+    },
+    "night_fee_per_assigned_user": {
+      "free": 0.0,
+      "control": 16.253229356042485,
+      "diff": -16.253229356042485,
+      "lift_pct": -100.0,
+      "diff_ci95": [
+        -16.734672519376137,
+        -15.814844273275284
+      ],
+      "lift_ci95_pct": [
+        -100.0,
+        -100.0
+      ],
+      "bootstrap_p_approx": 0.0022197558268590455,
+      "cluster_normal_p": 0.0,
+      "cluster_se_diff": 0.25209459676815,
+      "reps": 900
+    },
+    "day_orders_per_assigned_user": {
+      "free": 3.4539292823964356,
+      "control": 3.421299397186872,
+      "diff": 0.03262988520956345,
+      "lift_pct": 0.9537278507806946,
+      "diff_ci95": [
+        -0.027136264777067855,
+        0.08741383225044169
+      ],
+      "lift_ci95_pct": [
+        -0.7915998800014897,
+        2.5777495219273727
+      ],
+      "bootstrap_p_approx": 0.3263041065482797,
+      "cluster_normal_p": 0.27516376799113584,
+      "cluster_se_diff": 0.029901438476350146,
+      "reps": 900
+    },
+    "day_variable_cm_per_assigned_user": {
+      "free": 328.65720891079724,
+      "control": 323.67580904219693,
+      "diff": 4.981399868600306,
+      "lift_pct": 1.539009011313186,
+      "diff_ci95": [
+        -0.5091901786383474,
+        11.160854373195994
+      ],
+      "lift_ci95_pct": [
+        -0.15696127478301375,
+        3.4751549695449127
+      ],
+      "bootstrap_p_approx": 0.08657047724750278,
+      "cluster_normal_p": 0.10187861874146782,
+      "cluster_se_diff": 3.045212529877775,
+      "reps": 900
+    }
+  },
+  "balance": {
+    "city_chi2_p": 0.4924894781041237,
+    "counts_by_city_group": {
+      "control": {
+        "Bengaluru": 7119,
+        "Gurugram": 3798,
+        "Hyderabad": 3731,
+        "Mumbai": 6254
+      },
+      "free_delivery": {
+        "Bengaluru": 7255,
+        "Gurugram": 3729,
+        "Hyderabad": 3727,
+        "Mumbai": 6387
+      }
+    },
+    "pre_orders": {
+      "treatment_mean": 3.40757417764717,
+      "control_mean": 3.4141230504257964,
+      "standardized_difference": -0.002149467801319628,
+      "welch_p": 0.8256813902954211
+    },
+    "pre_gmv": {
+      "treatment_mean": 1961.7794449710875,
+      "control_mean": 1972.910631996938,
+      "standardized_difference": -0.006073728251828266,
+      "welch_p": 0.5337231001392788
+    },
+    "account_age_days": {
+      "treatment_mean": 253.61716750402883,
+      "control_mean": 256.56879724428285,
+      "standardized_difference": -0.02554993072266113,
+      "welch_p": 0.008847049709197698
+    }
+  },
+  "novelty": {
+    "diff_in_diff_per_assigned_user_last2_vs_first2": -0.04438988734802288,
+    "ci95": [
+      -0.055788769677144245,
+      -0.03299100501890151
+    ],
+    "p_value": 2.298983653882529e-14,
+    "early_treatment_per_user": 0.2087401649445445,
+    "early_control_per_user": 0.1582623672375849,
+    "late_treatment_per_user": 0.17219641672196417,
+    "late_control_per_user": 0.16610850636302746
+  }
+}

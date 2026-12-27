@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+.venv/
+.env
+.streamlit/secrets.toml
+# data/processed is intentionally tracked for a deploy-ready dashboard.
+
+# Generated SQLite database; reproducible with python src/analyze.py
+data/processed/zippto.sqlite
